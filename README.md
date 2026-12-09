@@ -4,7 +4,6 @@
 **Contacto:** a.mangiacapre@alum.uca.es  
 **Fecha de creación:** 9 de diciembre de 2026  
 **Institución:** Universidad de Cádiz
-
 **Campus:** Jerez de la Frontera 
 
 ## Resumen
